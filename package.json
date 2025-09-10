@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@qiun/ucharts": "^2.5.0-20230101",
+    "pinia": "^3.0.3",
+    "ucharts": "^0.0.0",
+    "uview-plus": "^3.5.41"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.43.0",
+    "@typescript-eslint/parser": "^8.43.0",
+    "typescript": "^5.9.2"
+  }
+}

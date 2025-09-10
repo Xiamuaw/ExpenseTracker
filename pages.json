@@ -1,0 +1,65 @@
+{
+  "pages": [
+    {
+      "path": "pages/Home",
+      "style": {
+        "navigationBarTitleText": "财务概览",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/BillDetail",
+      "style": {
+        "navigationBarTitleText": "账单详情"
+      }
+    },
+    {
+      "path": "pages/IncomeDetail",
+      "style": {
+        "navigationBarTitleText": "收入明细"
+      }
+    },
+    {
+      "path": "pages/ExpenseDetail",
+      "style": {
+        "navigationBarTitleText": "支出明细"
+      }
+    },
+    {
+      "path": "pages/Settings",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "个人财务",
+    "navigationBarBackgroundColor": "#f8f8f8",
+    "backgroundColor": "#f8f8f8"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#007AFF",
+    "borderStyle": "black",
+    "backgroundColor": "#F8F8F8",
+    "list": [
+      {
+        "pagePath": "pages/Home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/IncomeDetail",
+        "text": "收入"
+      },
+      {
+        "pagePath": "pages/ExpenseDetail",
+        "text": "支出"
+      },
+      {
+        "pagePath": "pages/Settings",
+        "text": "设置"
+      }
+    ]
+  }
+}
